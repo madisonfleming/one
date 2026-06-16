@@ -7,6 +7,12 @@
     @apply antialiased;
   }
   body {
-    @apply bg-slate-50 text-slate-900;
+    @apply bg-finance-bg text-white;
+  }
+}
+
+@layer utilities {
+  .finance-card {
+    @apply rounded-2xl border border-finance-border bg-finance-card shadow-card;
   }
 }
